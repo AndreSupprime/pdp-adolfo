@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sapato Social Wholecut Oxford Madrid Preto | Adolfo Turrion</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#0a0a0a',
+                            dark: '#161616',
+                            gold: '#d4af37',
+                            goldHover: '#b5952f',
+                            text: '#f5f5f5',
+                            muted: '#999999',
+                            border: '#2a2a2a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #f5f5f5;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .chiaroscuro-shadow {
+            box-shadow: inset 0 0 100px rgba(0,0,0,0.8);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* FAQ Animation */
+        .faq-content {
+            transition: all 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+        }
+        .faq-content.open {
+            max-height: 500px;
+            opacity: 1;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+        .open .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* Size Selector Radio Logic */
+        input[type="radio"]:checked + label {
+            background-color: #d4af37;
+            color: #0a0a0a;
+            border-color: #d4af37;
+            font-weight: 600;
+        }
+
+        /* Sticky Bottom Mobile Bar */
+        #sticky-cta {
+            transform: translateY(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        #sticky-cta.visible {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-sans selection:bg-brand-gold selection:text-black pb-24 md:pb-0">
+
+    <!-- Topbar / Urgency -->
+    <div class="bg-brand-gold text-black text-xs font-bold uppercase tracking-widest text-center py-2.5 px-4 flex justify-center items-center gap-2">
+        <i data-lucide="timer" class="w-4 h-4"></i>
+        <span>Estoque Reduzido: Últimas unidades do Lote Atual.</span>
+    </div>
+
+    <!-- Header -->
+    <header class="border-b border-brand-border py-5 sticky top-0 bg-brand-black/95 backdrop-blur-md z-40">
+        <div class="max-w-7xl mx-auto px-4 flex justify-center items-center">
+            <h1 class="font-serif text-2xl tracking-[0.2em] text-center uppercase font-bold text-white">
+                ADOLFO TURRION
+            </h1>
+        </div>
+    </header>
+
+    <!-- PRIMEIRA DOBRA: OTIMIZADA PARA CRO (Baseado no layout de cosméticos de alta conversão) -->
+    <section class="max-w-7xl mx-auto px-4 py-8 lg:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+            
+            <!-- ESQUERDA: Imagens do Produto (5 colunas) -->
+            <div class="lg:col-span-6 flex flex-col gap-4 sticky top-28 h-fit">
+                <div class="relative aspect-[4/5] bg-brand-dark rounded-sm overflow-hidden group">
+                    <img id="main-image" src="image_86bc10.png" alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 chiaroscuro-shadow pointer-events-none"></div>
+                    <!-- Tag de Mais Vendido -->
+                    <div class="absolute top-4 left-4 bg-brand-gold text-black text-xs font-bold uppercase tracking-wider py-1.5 px-3 rounded-sm shadow-lg">
+                        Best-Seller
+                    </div>
+                </div>
+                
+                <!-- Galeria -->
+                <div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+                    <button onclick="changeImage('image_86bc10.png')" class="relative aspect-square w-20 md:w-24 flex-shrink-0 bg-brand-dark border-2 border-brand-gold focus:outline-none">
+                        <img src="image_86bc10.png" alt="" class="w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('image_86bed8.png')" class="relative aspect-square w-20 md:w-24 flex-shrink-0 bg-brand-dark border-2 border-transparent hover:border-brand-border focus:outline-none">
+                        <img src="image_86bed8.png" alt="" class="w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('image_86beda.png')" class="relative aspect-square w-20 md:w-24 flex-shrink-0 bg-brand-dark border-2 border-transparent hover:border-brand-border focus:outline-none">
+                        <img src="image_86beda.png" alt="" class="w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('image_86beb9.jpg')" class="relative aspect-square w-20 md:w-24 flex-shrink-0 bg-brand-dark border-2 border-transparent hover:border-brand-border focus:outline-none">
+                        <img src="image_86beb9.jpg" alt="" class="w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('image_86beb6.jpg')" class="relative aspect-square w-20 md:w-24 flex-shrink-0 bg-brand-dark border-2 border-transparent hover:border-brand-border focus:outline-none">
+                        <img src="image_86beb6.jpg" alt="" class="w-full h-full object-cover">
+                    </button>
+                </div>
+            </div>
+
+            <!-- DIREITA: Copy de Conversão e Checkout (7 colunas) -->
+            <div class="lg:col-span-6 flex flex-col justify-center">
+                
+                <!-- Social Proof Imediato -->
+                <div class="flex items-center gap-2 mb-3">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <a href="#reviews" class="text-sm text-brand-muted hover:text-white underline decoration-brand-border transition-colors">
+                        4.9/5 (184 avaliações reais)
+                    </a>
+                </div>
+
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl leading-tight mb-2">Wholecut Oxford Madrid Preto</h2>
+                <p class="text-lg font-serif italic text-brand-muted mb-6">A maestria da peça única. O Oxford definitivo para homens que ditam as regras.</p>
+
+                <!-- Preço ancorado e Vantagem Financeira -->
+                <div class="bg-brand-dark p-5 rounded-sm border border-brand-border mb-6">
+                    <div class="flex items-end gap-3 mb-1">
+                        <span class="text-3xl md:text-4xl font-semibold text-white">R$ 1.190,00</span>
+                    </div>
+                    <div class="text-sm text-brand-muted mb-3">
+                        ou em até <strong class="text-white">10x de R$ 119,00 sem juros</strong> no cartão.
+                    </div>
+                    <div class="bg-green-900/20 border border-green-500/30 text-green-400 text-sm px-3 py-2 rounded-sm flex items-center gap-2 font-medium">
+                        <i data-lucide="zap" class="w-4 h-4"></i>
+                        R$ 1.130,50 no PIX (5% de desconto)
+                    </div>
+                </div>
+
+                <!-- Benefícios Escaneáveis (Modelo 4 em 1) -->
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="flex items-start gap-3">
+                        <div class="bg-brand-border p-2 rounded-full text-brand-gold shrink-0"><i data-lucide="scissors" class="w-4 h-4"></i></div>
+                        <div class="text-sm"><strong class="block text-white">Peça Única</strong> Sem emendas. O ápice da alfaiataria.</div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="bg-brand-border p-2 rounded-full text-brand-gold shrink-0"><i data-lucide="shield" class="w-4 h-4"></i></div>
+                        <div class="text-sm"><strong class="block text-white">Couro Box Calf</strong> Brilho intenso e extrema durabilidade.</div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="bg-brand-border p-2 rounded-full text-brand-gold shrink-0"><i data-lucide="wind" class="w-4 h-4"></i></div>
+                        <div class="text-sm"><strong class="block text-white">Forro em Pelica</strong> Absorve o suor e regula a temperatura.</div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="bg-brand-border p-2 rounded-full text-brand-gold shrink-0"><i data-lucide="hammer" class="w-4 h-4"></i></div>
+                        <div class="text-sm"><strong class="block text-white">Feito à Mão</strong> 120 etapas artesanais de construção.</div>
+                    </div>
+                </div>
+
+                <!-- Seletor de Tamanho (CRO Crucial) -->
+                <div class="mb-8">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="font-medium text-white">Selecione seu tamanho:</span>
+                        <button class="text-sm text-brand-muted underline hover:text-white flex items-center gap-1">
+                            <i data-lucide="ruler" class="w-4 h-4"></i> Guia de Medidas
+                        </button>
+                    </div>
+                    
+                    <div class="grid grid-cols-4 md:grid-cols-6 gap-2">
+                        <!-- Exemplo de tamanhos. Radio buttons ocultos por css, labels estilizadas -->
+                        <div class="relative">
+                            <input type="radio" name="size" id="size-38" class="peer sr-only">
+                            <label for="size-38" class="flex items-center justify-center h-12 border border-brand-border rounded-sm cursor-pointer hover:border-brand-gold transition-colors peer-checked:bg-brand-gold peer-checked:text-black peer-checked:font-bold">38</label>
+                        </div>
+                        <div class="relative">
+                            <input type="radio" name="size" id="size-39" class="peer sr-only">
+                            <label for="size-39" class="flex items-center justify-center h-12 border border-brand-border rounded-sm cursor-pointer hover:border-brand-gold transition-colors peer-checked:bg-brand-gold peer-checked:text-black peer-checked:font-bold">39</label>
+                        </div>
+                        <div class="relative">
+                            <input type="radio" name="size" id="size-40" class="peer sr-only" checked>
+                            <label for="size-40" class="flex items-center justify-center h-12 border border-brand-border rounded-sm cursor-pointer hover:border-brand-gold transition-colors peer-checked:bg-brand-gold peer-checked:text-black peer-checked:font-bold">40</label>
+                        </div>
+                        <!-- Tamanho com escassez -->
+                        <div class="relative">
+                            <input type="radio" name="size" id="size-41" class="peer sr-only">
+                            <label for="size-41" class="flex flex-col items-center justify-center h-12 border border-brand-border rounded-sm cursor-pointer hover:border-brand-gold transition-colors peer-checked:bg-brand-gold peer-checked:text-black peer-checked:font-bold">
+                                <span>41</span>
+                            </label>
+                            <span class="absolute -top-2 -right-2 bg-red-600 text-white text-[9px] font-bold px-1.5 py-0.5 rounded-sm z-10 animate-pulse">Restam 2</span>
+                        </div>
+                        <div class="relative">
+                            <input type="radio" name="size" id="size-42" class="peer sr-only">
+                            <label for="size-42" class="flex items-center justify-center h-12 border border-brand-border rounded-sm cursor-pointer hover:border-brand-gold transition-colors peer-checked:bg-brand-gold peer-checked:text-black peer-checked:font-bold">42</label>
+                        </div>
+                        <div class="relative opacity-50 cursor-not-allowed">
+                            <input type="radio" name="size" id="size-43" class="peer sr-only" disabled>
+                            <label for="size-43" class="flex items-center justify-center h-12 border border-brand-border rounded-sm bg-brand-dark text-brand-muted overflow-hidden relative">
+                                43
+                                <div class="absolute w-full h-px bg-brand-border rotate-45"></div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action Principal -->
+                <button id="main-cta" class="w-full bg-brand-gold hover:bg-brand-goldHover text-black font-bold uppercase tracking-widest py-5 px-8 rounded-sm transition-all duration-300 flex items-center justify-center group mb-4 shadow-[0_0_20px_rgba(212,175,55,0.2)] hover:shadow-[0_0_30px_rgba(212,175,55,0.4)]">
+                    <i data-lucide="shopping-bag" class="w-5 h-5 mr-3"></i>
+                    Adicionar ao Carrinho
+                </button>
+
+                <!-- Trust Badges (Matadores de Objeção) -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 py-4 border-t border-brand-border mt-4">
+                    <div class="flex flex-col items-center text-center gap-2 text-brand-muted hover:text-white transition-colors">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                        <span class="text-xs font-medium">Compra<br>100% Segura</span>
+                    </div>
+                    <div class="flex flex-col items-center text-center gap-2 text-brand-muted hover:text-white transition-colors">
+                        <i data-lucide="refresh-ccw" class="w-6 h-6"></i>
+                        <span class="text-xs font-medium">1ª Troca<br>Gratuita</span>
+                    </div>
+                    <div class="flex flex-col items-center text-center gap-2 text-brand-muted hover:text-white transition-colors">
+                        <i data-lucide="truck" class="w-6 h-6"></i>
+                        <span class="text-xs font-medium">Envio Expresso<br>Nacional</span>
+                    </div>
+                    <div class="flex flex-col items-center text-center gap-2 text-brand-muted hover:text-white transition-colors">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                        <span class="text-xs font-medium">Garantia de<br>Fábrica</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ANATOMIA DA OBRA (Substitui o DSB longo por algo mais visual e focado em benefícios como os cosméticos) -->
+    <section class="bg-brand-dark py-20 border-y border-brand-border">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <span class="text-brand-gold text-sm font-bold tracking-widest uppercase mb-4 block">Tecnologia & Tradição</span>
+            <h3 class="font-serif text-3xl md:text-4xl mb-12">A Engenharia do Madrid Preto</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Benefício 1 -->
+                <div class="bg-brand-black p-8 rounded-sm border border-brand-border/50 hover:border-brand-gold/50 transition-colors text-left group">
+                    <div class="w-14 h-14 bg-brand-dark rounded-full flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="maximize" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="font-serif text-xl mb-3 text-white">Construção Wholecut</h4>
+                    <p class="text-brand-muted text-sm leading-relaxed">
+                        Feito a partir de uma <strong>única pele de couro</strong>, sem recortes ou costuras laterais. Exige a seleção da pele mais perfeita e intocada. O resultado é uma silhueta limpa, formal e incrivelmente elegante.
+                    </p>
+                </div>
+
+                <!-- Benefício 2 -->
+                <div class="bg-brand-black p-8 rounded-sm border border-brand-border/50 hover:border-brand-gold/50 transition-colors text-left group">
+                    <div class="w-14 h-14 bg-brand-dark rounded-full flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="droplet" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="font-serif text-xl mb-3 text-white">Couro Box Calf Premium</h4>
+                    <p class="text-brand-muted text-sm leading-relaxed">
+                        O cabedal é forjado no prestigiado couro Box Calf de flor integral. Conhecido pelo seu brilho natural profundo, porosidade fina e capacidade de envelhecer com uma pátina magnífica com o passar dos anos.
+                    </p>
+                </div>
+
+                <!-- Benefício 3 -->
+                <div class="bg-brand-black p-8 rounded-sm border border-brand-border/50 hover:border-brand-gold/50 transition-colors text-left group">
+                    <div class="w-14 h-14 bg-brand-dark rounded-full flex items-center justify-center text-brand-gold mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="layers" class="w-6 h-6"></i>
+                    </div>
+                    <h4 class="font-serif text-xl mb-3 text-white">Interior 100% Pelica</h4>
+                    <p class="text-brand-muted text-sm leading-relaxed">
+                        O forro interno e a palmilha são revestidos em couro pelica extremamente macio. Ao contrário de forros sintéticos, a pelica absorve a umidade, regula a temperatura e molda-se perfeitamente à anatomia do seu pé.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PROVA SOCIAL (REVIEWS) - Gatilho Essencial -->
+    <section id="reviews" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b border-brand-border pb-6">
+            <div>
+                <h2 class="font-serif text-3xl md:text-4xl mb-3">Opinião de quem calça.</h2>
+                <div class="flex items-center gap-3">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <span class="text-white font-medium">4.9/5</span>
+                    <span class="text-brand-muted">Baseado em 184 compras verificadas</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Review 1 -->
+            <div class="bg-brand-dark p-6 rounded-sm border border-brand-border">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <span class="text-xs text-brand-muted">Há 2 semanas</span>
+                </div>
+                <h4 class="text-white font-medium mb-2">Impecável do início ao fim.</h4>
+                <p class="text-sm text-brand-muted mb-4 leading-relaxed">
+                    Comprei para o meu casamento. A ausência de costuras (wholecut) faz com que ele seja o sapato mais elegante que já tive. O couro é brilhante e rígido no início, mas cede e abraça o pé no segundo uso.
+                </p>
+                <div class="flex items-center gap-2 text-xs text-green-400 font-medium">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i> Comprador Verificado • Roberto A.
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-brand-dark p-6 rounded-sm border border-brand-border">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <span class="text-xs text-brand-muted">Há 1 mês</span>
+                </div>
+                <h4 class="text-white font-medium mb-2">Qualidade internacional.</h4>
+                <p class="text-sm text-brand-muted mb-4 leading-relaxed">
+                    Uso com meus ternos de alfaiataria em reuniões de diretoria. Não perde em nada para as marcas inglesas que costumava comprar. A forma calçou perfeitamente a minha numeração padrão (41).
+                </p>
+                <div class="flex items-center gap-2 text-xs text-green-400 font-medium">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i> Comprador Verificado • Dr. Fernando M.
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-brand-dark p-6 rounded-sm border border-brand-border">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <span class="text-xs text-brand-muted">Há 2 meses</span>
+                </div>
+                <h4 class="text-white font-medium mb-2">Um investimento.</h4>
+                <p class="text-sm text-brand-muted mb-4 leading-relaxed">
+                    O acabamento interno em pelica faz muita diferença para quem passa mais de 10 horas com o sapato. Esteticamente é agressivo e elegante. O solado blaqueado passa muita segurança.
+                </p>
+                <div class="flex items-center gap-2 text-xs text-green-400 font-medium">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i> Comprador Verificado • Carlos S.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FAQ OTIMIZADO -->
+    <section class="bg-brand-dark py-20 border-y border-brand-border">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl md:text-4xl">Dúvidas Frequentes</h2>
+            </div>
+
+            <div class="space-y-3">
+                <div class="border border-brand-border bg-brand-black rounded-sm px-6 py-4 cursor-pointer hover:border-brand-gold/50 transition-colors" onclick="toggleFaq(this)">
+                    <div class="flex justify-between items-center select-none">
+                        <h4 class="font-bold text-white text-[15px]">O modelo Madrid calça o tamanho exato?</h4>
+                        <i data-lucide="plus" class="w-5 h-5 text-brand-gold faq-icon transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-content text-brand-muted text-sm leading-relaxed">
+                        Sim, a fôrma do Madrid é padrão brasileiro. Recomendamos que compre o tamanho que você está acostumado a usar em sapatos sociais de bico amendoado. Ele se moldará perfeitamente após os primeiros dias de uso.
+                    </div>
+                </div>
+
+                <div class="border border-brand-border bg-brand-black rounded-sm px-6 py-4 cursor-pointer hover:border-brand-gold/50 transition-colors" onclick="toggleFaq(this)">
+                    <div class="flex justify-between items-center select-none">
+                        <h4 class="font-bold text-white text-[15px]">E se não servir, a troca é fácil?</h4>
+                        <i data-lucide="plus" class="w-5 h-5 text-brand-gold faq-icon transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-content text-brand-muted text-sm leading-relaxed">
+                        Extremamente fácil. A primeira troca é 100% por nossa conta. Você tem até 7 dias após o recebimento para solicitar a troca por outro tamanho de forma rápida e sem burocracia através do nosso portal.
+                    </div>
+                </div>
+
+                <div class="border border-brand-border bg-brand-black rounded-sm px-6 py-4 cursor-pointer hover:border-brand-gold/50 transition-colors" onclick="toggleFaq(this)">
+                    <div class="flex justify-between items-center select-none">
+                        <h4 class="font-bold text-white text-[15px]">Posso usá-lo sem meia ou com meia invisível?</h4>
+                        <i data-lucide="plus" class="w-5 h-5 text-brand-gold faq-icon transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-content text-brand-muted text-sm leading-relaxed">
+                        O Wholecut Madrid é um clássico altamente formal. Embora o interior em pelica ofereça conforto para uso sem meia, as regras de etiqueta clássica exigem o uso de meias sociais finas (preferencialmente pretas ou em tom escuro) com este nível de calçado e alfaiataria.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-black py-12 border-t border-brand-border text-center">
+        <div class="max-w-xl mx-auto px-4">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Pix_Logo.png/1200px-Pix_Logo.png" alt="" class="h-6 mx-auto mb-4 opacity-50 grayscale hover:grayscale-0 transition-all">
+            <p class="text-sm text-brand-muted mb-8">Pague com PIX e garanta 5% de desconto.</p>
+            <div class="text-xs text-brand-muted/40">
+                &copy; 2026 Adolfo Turrion. O luxo é nos detalhes.
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY CTA MOBILE (O Gatilho Oculto da Avozon/Cosméticos) -->
+    <div id="sticky-cta" class="fixed bottom-0 left-0 w-full bg-brand-dark border-t border-brand-border p-4 z-50 md:hidden flex items-center justify-between shadow-[0_-10px_20px_rgba(0,0,0,0.5)]">
+        <div>
+            <div class="text-xs text-brand-muted line-through">R$ 1.190,00</div>
+            <div class="text-lg font-bold text-brand-gold">10x R$ 119,00</div>
+        </div>
+        <button onclick="window.scrollTo(0,0)" class="bg-brand-gold text-black font-bold uppercase text-sm py-3 px-6 rounded-sm">
+            Comprar Agora
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Inicializar ícones do Lucide
+        lucide.createIcons();
+
+        // Galeria de Imagens
+        function changeImage(src) {
+            const mainImg = document.getElementById('main-image');
+            mainImg.style.opacity = '0.5';
+            setTimeout(() => {
+                mainImg.src = src;
+                mainImg.style.opacity = '1';
+            }, 150);
+            
+            // Atualizar borda ativa nas miniaturas
+            const buttons = document.querySelectorAll('.overflow-x-auto button');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-brand-gold');
+                btn.classList.add('border-transparent');
+                
+                const img = btn.querySelector('img');
+                if (img.src.includes(src.split('?')[0])) {
+                    btn.classList.remove('border-transparent');
+                    btn.classList.add('border-brand-gold');
+                }
+            });
+        }
+
+        // Accordion do FAQ com mudança de ícone (Plus para Minus)
+        function toggleFaq(element) {
+            const allContainers = document.querySelectorAll('.bg-brand-black.cursor-pointer');
+            
+            allContainers.forEach(container => {
+                if(container !== element) {
+                    container.classList.remove('open');
+                    const icon = container.querySelector('.faq-icon');
+                    icon.setAttribute('data-lucide', 'plus');
+                    lucide.createIcons();
+                }
+            });
+
+            element.classList.toggle('open');
+            const icon = element.querySelector('.faq-icon');
+            
+            if (element.classList.contains('open')) {
+                icon.setAttribute('data-lucide', 'minus');
+            } else {
+                icon.setAttribute('data-lucide', 'plus');
+            }
+            lucide.createIcons();
+        }
+
+        // Observer para o Sticky CTA (Mostra o rodapé móvel quando o botão principal sai da tela)
+        const mainCta = document.getElementById('main-cta');
+        const stickyCta = document.getElementById('sticky-cta');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting && window.innerWidth < 768) {
+                    stickyCta.classList.add('visible');
+                } else {
+                    stickyCta.classList.remove('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        observer.observe(mainCta);
+    </script>
+</body>
+</html>
